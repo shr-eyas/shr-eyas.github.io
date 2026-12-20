@@ -3,8 +3,8 @@
 // The build (vite.config.ts) replaces the two placeholders below with the
 // list of files in dist/ and a hash of that list. In `npm run dev` this file
 // is not registered at all.
-const VERSION = "d4fa2b7bdd74"
-const PRECACHE = ["assets/index-B7EmGbIq.css","assets/index-BQyJKk6A.js","data/caro-slav-black.json","data/e4-white.json","data/london-white.json","engine/stockfish-19-lite-single.js","engine/stockfish-19-lite-single.wasm","favicon.svg","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"]
+const VERSION = "c3885897397c"
+const PRECACHE = ["assets/index-B7EmGbIq.css","assets/index-DZOHovAb.js","data/caro-slav-black.json","data/e4-white.json","data/london-white.json","engine/stockfish-19-lite-single.js","engine/stockfish-19-lite-single.wasm","favicon.svg","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"]
 const CACHE = `opening-trainer-${VERSION}`
 
 self.addEventListener('install', (event) => {
