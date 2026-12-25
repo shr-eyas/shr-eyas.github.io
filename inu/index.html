@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#031810" />
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='82' font-size='83'%3E🌺%3C/text%3E%3C/svg%3E"
+  />
+  <title>Garden</title>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="lock" viewBox="0 0 24 24">
+          <rect x="5" y="10" width="14" height="11" rx="3" />
+          <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3" />
+        </symbol>
+      </defs>
+    </svg>
+    <canvas
+      id="field"
+      aria-label="A three-dimensional garden of hibiscus and roses"
+    ></canvas>
+    <div id="lights" aria-hidden="true"></div>
+    <main>
+      <form>
+        <div class="entry">
+          <svg><use href="#lock" /></svg>
+          <input
+            type="password"
+            placeholder="Password"
+            aria-label="Password"
+            autocomplete="current-password"
+            enterkeyhint="go"
+            autocapitalize="none"
+            spellcheck="false"
+            required
+          />
+          <button aria-label="Enter garden" id="enter">
+            <svg><path d="M4 12h16m-7-7 7 7-7 7" /></svg>
+          </button>
+        </div>
+        <div role="alert"></div>
+      </form>
+    </main>
+    <script type="module" src="garden.js"></script>
+  </body>
+</html>
